@@ -1,38 +1,48 @@
-PREDICTIVE MAINTENANCE FOR INDUSTRIAL EQUIPMENT
+# Predictive Maintenance Using Machine Learning
 
-Project Objective:
-This project predicts whether industrial equipment is likely to
-experience a failure within the next 24 hours using sensor and
-maintenance-related data.
+## Overview
+This project uses machine learning to estimate equipment failure risk within the next 24 hours using sensor data.
 
-Dataset:
-The dataset contains machine sensor readings including temperature,
-vibration, pressure, operating hours and maintenance information.
+The project was developed as part of my Machine Learning with Python internship training at YHills Edutech.
 
-Machine Learning Models:
-1. Logistic Regression
-2. Random Forest
+## Objectives
+- Analyze equipment sensor data.
+- Perform data preprocessing and feature engineering.
+- Create lag and rolling-window features.
+- Train and evaluate machine learning models.
+- Estimate equipment failure risk.
 
-Evaluation Metrics:
-- Precision
-- Recall
-- F1 Score
-- PR-AUC
-- ROC-AUC
-- Confusion Matrix
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Jupyter Notebook
 
-Outputs:
-- Trained machine learning model
-- Machine risk scores
-- High-risk machine list
-- Risk monitoring visualization
+## Machine Learning Models
+- Logistic Regression
+- Random Forest
 
-Tools Used:
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
-Joblib
-Jupyter Notebook
+## Project Workflow
+1. Data collection using a synthetic practice dataset.
+2. Data preprocessing and exploratory analysis.
+3. Feature engineering using lag and rolling features.
+4. Model training and evaluation.
+5. Failure-risk prediction.
+6. Streamlit dashboard for displaying results.
+
+## Dataset
+The project uses synthetic sensor data created for learning and demonstration purposes. It does not represent real industrial equipment data.
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Author
+Akhil Singh
+
+[GitHub](https://github.com/akhilsingh1805pc-source) | [LinkedIn](https://www.linkedin.com/in/akhil-singh-3484b6431/)
